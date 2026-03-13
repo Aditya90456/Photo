@@ -1,0 +1,5 @@
+{
+  "name": "Photo Gallery App",
+  "description": "A responsive photo gallery fetching from Picsum API with search and favorites functionality.",
+  "requestFramePermissions": []
+}
